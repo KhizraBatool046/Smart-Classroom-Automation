@@ -1,0 +1,11 @@
+Paid Tools and Services
+
+No paid or premium tools/services were used in this project.
+
+Tools used:
+- Visual Studio Code
+- Ubuntu / WSL
+- PHP
+- MariaDB
+- Apache
+- Chart.js
